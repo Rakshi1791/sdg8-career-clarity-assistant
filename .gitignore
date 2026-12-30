@@ -1,0 +1,19 @@
+.env
+
+venv/
+.venv/
+
+__pycache__/
+*.py[cod]
+
+data/chroma_db/
+
+.streamlit/secrets.toml
+
+*.log
+
+.DS_Store
+Thumbs.db
+data/documents/Resume (3).pdf
+data/documents/MRAKSHITHA_FlowCV_Resume_2026-12-29.pdf
+.agents/skills/developing-with-streamlit
